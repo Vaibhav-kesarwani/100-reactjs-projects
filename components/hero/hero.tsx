@@ -3,6 +3,7 @@ import { cn } from "@/lib/utils";
 import Link from "next/link";
 import { buttonVariants } from "../ui/button";
 import AnimatedBadge from "../utils/animated-badge";
+import AnimatedNumber from "../utils/animated-number";
 import { AuroraText } from "../utils/aurora-text";
 
 export default function Hero() {
@@ -62,7 +63,7 @@ export default function Hero() {
               <div key={index} className="border border-border p-3 rounded-2xl">
                 <div className="flex items-center justify-center gap-3">
                   <h3 className="text-2xl md:text-3xl font-semibold">
-                    {item.label}
+                    <AnimatedNumber value={item.label} />
                   </h3>
                   {Icon && <Icon className="size-3 md:size-5" />}
                 </div>
